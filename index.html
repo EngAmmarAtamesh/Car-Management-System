@@ -18,11 +18,11 @@
         <h2>Admin Login</h2>
         <div class="form-group">
             <label for="adminEmail">Email</label>
-            <input type="email" id="adminEmail" placeholder="any email">
+            <input type="email" id="adminEmail" placeholder="any email" required>
         </div>
         <div class="form-group">
             <label for="adminPassword">Password</label>
-            <input type="password" id="adminPassword" placeholder="any password">
+            <input type="password" id="adminPassword" placeholder="any password" required>
         </div>
         <button id="loginBtn" class="submit-btn">Login</button>
     </section>
@@ -33,15 +33,15 @@
         <form id="carForm">
             <div class="form-group">
                 <label for="carName">Car Name</label>
-                <input type="text" id="carName" placeholder="Car Name">
+                <input type="text" id="carName" placeholder="Car Name" required>
             </div>
             <div class="form-group">
                 <label for="brand">Brand</label>
-                <input type="text" id="brand" placeholder="Brand">
+                <input type="text" id="brand" placeholder="Brand" required>
             </div>
             <div class="form-group">
                 <label for="model">Model</label>
-                <input type="text" id="model" placeholder="Model">
+                <input type="text" id="model" placeholder="Model" required>
             </div>
             <div class="form-group">
                 <label for="price">Price</label>
@@ -71,11 +71,11 @@
         <h2>User Login</h2>
         <div class="form-group">
             <label for="userEmail">Email</label>
-            <input type="email" id="userEmail" placeholder="any email">
+            <input type="email" id="userEmail" placeholder="any email" required>
         </div>
         <div class="form-group">
             <label for="userPassword">Password</label>
-            <input type="password" id="userPassword" placeholder="any password">
+            <input type="password" id="userPassword" placeholder="any password"required>
         </div>
         <button id="userLoginBtn" class="submit-btn">Login</button>
 
@@ -104,11 +104,11 @@
             <h3>Checkout</h3>
             <div class="form-group">
                 <label for="userName">Name</label>
-                <input type="text" id="userName">
+                <input type="text" id="userName" required>
             </div>
             <div class="form-group">
                 <label for="userPhone">Phone</label>
-                <input type="text" id="userPhone">
+                <input type="text" id="userPhone" required>
             </div>
             <div class="form-group">
                 <label for="userAddress">Address (for buying)</label>
@@ -116,7 +116,7 @@
             </div>
             <div class="form-group" id="rentalDaysGroup">
                 <label for="rentalDays">Rental Days (for renting)</label>
-                <input type="number" id="rentalDays">
+                <input type="number" id="rentalDays" required>
             </div>
             <button id="checkoutBtn" class="submit-btn">Confirm</button>
             <p id="checkoutSuccess" style="color:green; font-weight:bold;"></p>

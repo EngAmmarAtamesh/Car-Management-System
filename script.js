@@ -3,13 +3,13 @@ function initializeCars(){
     if(!localStorage.getItem("cars")){
         const defaultCars = [
             {name: "BMW X5", brand: "BMW", model: "2022", price: 80000, serviceType: "sale",
-             image: "E:\Depi Round4\Car Management System\images (1).jpg"},
+             image: "images/images (1).png"},
             {name: "Audi A6", brand: "Audi", model: "2021", price: 60000, serviceType: "sale",
-             image: "E:\Depi Round4\Car Management System\images (2).jpg"},
+             image: "images/images (2).png"},
             {name: "Toyota Corolla", brand: "Toyota", model: "2020", price: 100, serviceType: "rent",
-             image: "https://cdn.pixabay.com/photo/2012/05/29/00/43/toyota-49214_960_720.jpg"},
+             image: "images/images (3).png"},
             {name: "Mercedes C-Class", brand: "Mercedes", model: "2022", price: 90000, serviceType: "sale",
-             image: "E:\Depi Round4\Car Management System\images (3).jpg"},
+             image: "images/images.png"},
             {name: "Ford Mustang", brand: "Ford", model: "2019", price: 200, serviceType: "rent",
              image: "E:\Depi Round4\Car Management System\images.jpg"}
         ];
